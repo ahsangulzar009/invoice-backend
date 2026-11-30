@@ -5,6 +5,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const aiInvoiceRouter = express.Router();
+aiInvoiceRouter.use(requireAuth);
 
 const API_KEY = process.env.GEMINI_API_KEY;
 
