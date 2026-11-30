@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# npm / package manager configs (tokens ho sakte hain)
+.npmrc
+.yarnrc
+.yarnrc.yml
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor files
+.vscode/
+.idea/
+
+# build / coverage
+dist/
+build/
+coverage/
