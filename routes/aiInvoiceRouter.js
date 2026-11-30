@@ -1,5 +1,6 @@
 import express from "express";
 import { GoogleGenAI } from "@google/genai";
+import { requireAuth } from '../middleware/requireAuth.js';
 import dotenv from "dotenv";
 
 dotenv.config();
