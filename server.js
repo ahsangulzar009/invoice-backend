@@ -14,7 +14,7 @@ const port = 4000;
 // MIDDLEAWARE
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://invoice-six-ruddy.vercel.app/"],
+    origin: ["http://localhost:5173", "https://invoice-six-ruddy.vercel.app"],
     credentials: true,
   }),
 );
